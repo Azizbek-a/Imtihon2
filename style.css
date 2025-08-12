@@ -1,0 +1,72 @@
+.aq{
+    border: red solid;
+    text-align: center;
+    background-color: lightblue;
+    border-radius: 20px;
+}
+.aw{
+    color: red;
+}
+.ae{
+    color: green;
+}
+.ar{
+    border: yellow solid;
+    background-color: yellow;
+    text-align: center;
+    color: green;
+}
+.at{
+   background-color: black;
+    width: 1500px;
+    height: 500px;
+    text-align: center;
+    border-radius: 5px;
+}
+.au{
+    width: 1300px;
+    height: 40px;
+}
+.ai{
+    color: green;
+}
+.ao{
+    background-color: lightblue;
+    width: 200px;
+    height: 30px;
+    color: white;
+    font-size: medium;
+    border: none;
+}
+th,
+thead,
+table,
+tr,
+tbody,
+td{
+    border: black  solid;
+    border-collapse: collapse;
+    text-align: center;
+}
+.ap{
+    background-color: green;
+    color: white;
+    width: 200px;
+    border: black solid;
+}
+.aj{
+    background-color: blue;
+    color: white;
+    width: 1500px;
+    border: white;
+}
+.ak{
+    background-color: red;
+    color: white;
+}
+.an{
+    background-color: black;
+    color: white;
+       width: 1500px;
+       border: black solid;
+}
